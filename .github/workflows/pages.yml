@@ -27,12 +27,7 @@ jobs:
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: |
-            index.html
-            diseñoArmory.png
-            favicon.png
-            capturaApp.jpg
-            capturaPlaylist.jpg
+          path: .
 
       - name: Deploy to GitHub Pages
         id: deployment
