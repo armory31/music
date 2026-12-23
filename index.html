@@ -48,51 +48,89 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Armory Music",
-    "alternateName": "ARMORY",
-    "operatingSystem": "Android",
-    "applicationCategory": "MultimediaApplication",
-    "description": "Armory Music™ es el reproductor de música premium gratis para Android 2026. Streaming sin anuncios y calidad HD.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "ratingCount": "142" },
-    "review": [
-      { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Miguel G." }, "reviewBody": "El mejor reproductor de musica premium gratis. He probado mil apps y siempre hay publicidad. Con Armory Music nada de eso. Calidad de sonido increíble." },
-      { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Sara L." }, "reviewBody": "Las playlists personalizadas son una pasada. Todo sin pagar nada y sin que te interrumpan. 100% recomendado." }
-    ],
-    "brand": { "@type": "Brand", "name": "Armory Music" },
-    "sameAs": ["https://www.instagram.com/armory_music","https://www.tiktok.com/@armory_music"]
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Armory Music",
-    "alternateName": "ARMORY Reproductor de Música",
-    "url": "https://armory31.github.io/music/",
-    "logo": "https://armory31.github.io/music/favicon.png",
-    "description": "Armory Music™ es la marca e identidad oficial detrás del reproductor de música premium gratis para Android.",
-    "foundingDate": "2026",
-    "sameAs": ["https://www.instagram.com/armory_music","https://www.tiktok.com/@armory_music"],
-    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://armory31.github.io/music/" }
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [{
-      "@type": "Question",
-      "name": "¿Armory Music es realmente una marca de reproductores de música premium gratis?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Sí. Armory Music™ es la marca oficial de un reproductor de música online 100% gratis, sin anuncios, sin compras integradas y sin suscripciones. Una experiencia premium sin pagar ni un céntimo." }
-    }, {
-      "@type": "Question",
-      "name": "¿Cuánto pesa la APK de la app de Armory Music para Android?",
-      "acceptedAnswer": { "@type": "Answer", "text": "La APK de Armory Music pesa aproximadamente 35 MB, una descarga ligera y rápida de instalar en cualquier Android moderno." }
-    }]
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://armory31.github.io/music/#website",
+        "url": "https://armory31.github.io/music/",
+        "name": "Armory Music",
+        "alternateName": "ARMORY Reproductor de Música",
+        "inLanguage": "es",
+        "publisher": { "@id": "https://armory31.github.io/music/#organization" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://armory31.github.io/music/#organization",
+        "name": "Armory Music",
+        "alternateName": "ARMORY Reproductor de Música",
+        "url": "https://armory31.github.io/music/",
+        "logo": "https://armory31.github.io/music/favicon.png",
+        "description": "Armory Music™ es la marca e identidad oficial detrás del reproductor de música premium gratis para Android.",
+        "foundingDate": "2026",
+        "sameAs": [
+          "https://www.instagram.com/armory_music",
+          "https://www.tiktok.com/@armory_music"
+        ],
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://armory31.github.io/music/"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://armory31.github.io/music/#software",
+        "name": "Armory Music",
+        "alternateName": "ARMORY",
+        "url": "https://armory31.github.io/music/",
+        "operatingSystem": "Android",
+        "applicationCategory": "MultimediaApplication",
+        "description": "Armory Music™ es el reproductor de música premium gratis para Android 2026. Streaming sin anuncios y calidad HD.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "ratingCount": "142" },
+        "review": [
+          {
+            "@type": "Review",
+            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
+            "author": { "@type": "Person", "name": "Miguel G." },
+            "reviewBody": "El mejor reproductor de musica premium gratis. He probado mil apps y siempre hay publicidad. Con Armory Music nada de eso. Calidad de sonido increíble."
+          },
+          {
+            "@type": "Review",
+            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
+            "author": { "@type": "Person", "name": "Sara L." },
+            "reviewBody": "Las playlists personalizadas son una pasada. Todo sin pagar nada y sin que te interrumpan. 100% recomendado."
+          }
+        ],
+        "brand": { "@id": "https://armory31.github.io/music/#organization" },
+        "publisher": { "@id": "https://armory31.github.io/music/#organization" },
+        "sameAs": [
+          "https://www.instagram.com/armory_music",
+          "https://www.tiktok.com/@armory_music"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://armory31.github.io/music/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Armory Music es realmente una marca de reproductores de música premium gratis?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Armory Music™ es la marca oficial de un reproductor de música online 100% gratis, sin anuncios, sin compras integradas y sin suscripciones. Una experiencia premium sin pagar ni un céntimo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto pesa la APK de la app de Armory Music para Android?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La APK de Armory Music pesa aproximadamente 35 MB, una descarga ligera y rápida de instalar en cualquier Android moderno."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 
@@ -1484,7 +1522,7 @@
     </nav>
 
     <div class="dock-actions">
-      <a href="/donaciones" class="btn btn-ghost dock-donate" title="Apoyar el desarrollo gratuito de Armory Music">
+      <a href="https://armory31.github.io/donaciones/" class="btn btn-ghost dock-donate" title="Apoyar el desarrollo gratuito de Armory Music">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.3" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
         Donar
       </a>
@@ -1519,7 +1557,7 @@
           </p>
 
           <div class="hero-actions">
-            <a href="/donaciones" class="btn btn-donate-hero" title="Apoyar el proyecto Armory Music mediante donación">
+            <a href="https://armory31.github.io/donaciones/" class="btn btn-donate-hero" title="Apoyar el proyecto Armory Music mediante donación">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.3" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               Donar
             </a>
@@ -1875,7 +1913,7 @@
               Descargar APK · v1(Gratis)
             </a>
 
-            <a href="/donaciones" class="btn btn-ghost" style="font-size:0.84rem;padding:1.1rem 2.2rem;" title="Apoyar el desarrollo gratuito de Armory Music">
+            <a href="https://armory31.github.io/donaciones/" class="btn btn-ghost" style="font-size:0.84rem;padding:1.1rem 2.2rem;" title="Apoyar el desarrollo gratuito de Armory Music">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               Donar al proyecto
             </a>
@@ -2033,7 +2071,7 @@
           <a href="#caracteristicas">Tecnología</a>
           <a href="#testimonios">Reseñas</a>
           <a href="#faq">FAQ</a>
-          <a href="/donaciones">Donaciones</a>
+          <a href="https://armory31.github.io/donaciones/">Donaciones</a>
           <a href="#sugerencias">Contacto</a>
         </nav>
       </div>
@@ -2057,7 +2095,7 @@
       <a href="https://armory31.github.io/musica-sin-anuncios-android/">Música sin anuncios Android</a>
       <a href="https://armory31.github.io/armory-vs-spotify/">ARMORY vs Spotify</a>
       <a href="https://armory31.github.io/descargar-apk-musica-android/">Descargar APK música Android</a>
-      <a href="/donaciones">Apoyar a Armory Music</a>
+      <a href="https://armory31.github.io/donaciones/">Apoyar a Armory Music</a>
       <a href="https://armory31.github.io/armory-privacidad/" target="_blank">Política de Privacidad</a>
     </div>
 
@@ -2075,7 +2113,7 @@
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
     Descargar
   </a>
-  <a href="/donaciones" class="btn btn-ghost" title="Donar a Armory Music">
+  <a href="https://armory31.github.io/donaciones/" class="btn btn-ghost" title="Donar a Armory Music">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
     Donar
   </a>
